@@ -26,13 +26,13 @@
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [友链还没换，我先发邮件请对方撤了](https://xingwangzhe.fun/posts/my-site-isnt-clean/)
 - [校园里下了一场没留住的雪](https://xingwangzhe.fun/posts/campus-december-snow-20261203/)
 - [招商银行万事达人民币借记卡实办：学生怎么领卡，Google Pay 能不能绑？](https://xingwangzhe.fun/posts/cmb-mastercard-debit-card-google-pay/)
 - [我开发了一款在永昌堡守夜的割草游戏《守望 · 永昌》](https://xingwangzhe.fun/posts/watch-yongchang-osgj/)
 - [2026 OSGJ 日志三：不用推进一局，也能直接查看游戏状态](https://xingwangzhe.fun/posts/osgj-devlog-3-direct-debug-scenes/)
 - [2026 OSGJ 日志二：把战斗调试拆成看得见的场景](https://xingwangzhe.fun/posts/osgj-devlog-2-debuggable-battle/)
 - [《山梨糖醇的通透》](https://xingwangzhe.fun/posts/sorbitol-clearout/)
-- [2026 OSGJ 日志一：〈滚幕〉](https://xingwangzhe.fun/posts/osgj-devlog-1-credits/)
 <!-- BLOG-POST-LIST:END -->
 
 ### GPG Public Key
