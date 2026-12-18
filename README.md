@@ -26,13 +26,13 @@
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [别了，安娜的档案](https://xingwangzhe.fun/posts/anna-archive-farewell/)
-- [用终端查东北大学教务：NEU-JW CLI](https://xingwangzhe.fun/posts/neu-jw-cli/)
-- [隔墙有字：聊聊浏览器插件 Bypass Paywalls Clean](https://xingwangzhe.fun/posts/how-web-paywalls-work/)
-- [Hello from my AI：当 AI 只能问一个问题](https://xingwangzhe.fun/posts/hello-from-my-ai/)
-- [Steam 只用 IPv6 下载游戏：校园网免流量计费](https://xingwangzhe.fun/posts/steam-download-ipv6-only/)
-- [友链还没换，我先发邮件请对方撤了](https://xingwangzhe.fun/posts/my-site-isnt-clean/)
-- [校园里下了一场没留住的雪](https://xingwangzhe.fun/posts/campus-december-snow-20261203/)
+- [开往:到了](https://xingwangzhe.fun/posts/kaiwang-arrival/)
+- [计算理论-上下文无关文法](https://xingwangzhe.fun/posts/context-free-grammar-notes/)
+- [计算理论-有限自动机&lpar;FA&rpar;](https://xingwangzhe.fun/posts/finite-automata-notes/)
+- [计算理论-形式语言](https://xingwangzhe.fun/posts/formal-languages-notes/)
+- [Learn Markdown](https://xingwangzhe.fun/posts/learn-markdown/)
+- [通过创建钢琴学习响应式网页设计](https://xingwangzhe.fun/posts/freecodecamp-css-piano/)
+- [通过创建猫咪绘画学习中级 CSS](https://xingwangzhe.fun/posts/freecodecamp-css-cat-painting/)
 <!-- BLOG-POST-LIST:END -->
 
 ### GPG Public Key
