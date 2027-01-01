@@ -26,11 +26,11 @@
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [秋风过长廊，疏灯照薄霜——2026 年终总结](https://xingwangzhe.fun/posts/fybh2026/)
 - [开往:到了](https://xingwangzhe.fun/posts/kaiwang-arrival/)
 - [计算理论-上下文无关文法](https://xingwangzhe.fun/posts/context-free-grammar-notes/)
 - [计算理论-有限自动机&lpar;FA&rpar;](https://xingwangzhe.fun/posts/finite-automata-notes/)
 - [计算理论-形式语言](https://xingwangzhe.fun/posts/formal-languages-notes/)
-- [Learn Markdown](https://xingwangzhe.fun/posts/learn-markdown/)
 - [通过创建钢琴学习响应式网页设计](https://xingwangzhe.fun/posts/freecodecamp-css-piano/)
 - [通过创建猫咪绘画学习中级 CSS](https://xingwangzhe.fun/posts/freecodecamp-css-cat-painting/)
 <!-- BLOG-POST-LIST:END -->
